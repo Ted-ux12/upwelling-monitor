@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-01T04:30:00",
+  "generated_at": "2026-12-01T05:00:00",
   "window_start": "2026-11-25T00:00:00",
-  "data_through": "2026-12-01T04:30:00",
+  "data_through": "2026-12-01T05:00:00",
   "sampling": "last_valid_sample_per_hour",
   "series": {
     "water_temp": [
@@ -302,8 +302,8 @@
         "temperature_c": 14.937
       },
       {
-        "time": "2026-12-01T04:28:37",
-        "temperature_c": 14.937
+        "time": "2026-12-01T04:58:42",
+        "temperature_c": 15.0
       }
     ],
     "dht22": [
@@ -678,9 +678,9 @@
         "enclosure_humidity_pct": 45.1
       },
       {
-        "time": "2026-12-01T04:02:51",
+        "time": "2026-12-01T04:47:52",
         "enclosure_temperature_c": 15.2,
-        "enclosure_humidity_pct": 44.9
+        "enclosure_humidity_pct": 45.0
       }
     ],
     "light": [
@@ -981,7 +981,7 @@
         "illuminance_lux": 0.0
       },
       {
-        "time": "2026-12-01T04:24:40",
+        "time": "2026-12-01T04:54:45",
         "illuminance_lux": 0.0
       }
     ],
@@ -2171,7 +2171,7 @@
         "daily_consumption_kwh": 0.0
       },
       {
-        "time": "2026-12-01T04:25:02",
+        "time": "2026-12-01T04:55:02",
         "battery_voltage_v": 50.4,
         "battery_current_a": -0.4,
         "battery_power_w": 20.0,
