@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08T17:00:01",
+  "generated_at": "2026-12-08T17:30:01",
   "window_start": "2026-12-02T00:00:00",
-  "data_through": "2026-12-08T17:00:01",
+  "data_through": "2026-12-08T17:30:01",
   "sampling": "last_valid_sample_per_hour",
   "series": {
     "water_temp": [

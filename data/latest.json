@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T17:00:01",
-  "data_through": "2026-12-08T17:00:01",
+  "generated_at": "2026-12-08T17:30:01",
+  "data_through": "2026-12-08T17:30:01",
   "update_frequency": "daily",
   "sensors": {
     "water_temp": {
