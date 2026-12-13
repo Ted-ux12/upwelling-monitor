@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-13T23:00:00",
+  "generated_at": "2026-12-13T23:30:00",
   "window_start": "2026-12-07T00:00:00",
-  "data_through": "2026-12-13T23:00:00",
+  "data_through": "2026-12-13T23:30:00",
   "sampling": "last_valid_sample_per_hour",
   "series": {
     "water_temp": [
@@ -435,6 +435,10 @@
       },
       {
         "time": "2026-12-13T22:56:25",
+        "temperature_c": 11.25
+      },
+      {
+        "time": "2026-12-13T23:26:31",
         "temperature_c": 11.25
       }
     ],
@@ -978,6 +982,11 @@
         "time": "2026-12-13T22:55:15",
         "enclosure_temperature_c": 11.0,
         "enclosure_humidity_pct": 37.3
+      },
+      {
+        "time": "2026-12-13T23:25:17",
+        "enclosure_temperature_c": 11.0,
+        "enclosure_humidity_pct": 37.0
       }
     ],
     "light": [
@@ -1406,7 +1415,11 @@
         "illuminance_lux": 0.0
       },
       {
-        "time": "2026-12-13T22:54:08",
+        "time": "2026-12-13T22:59:09",
+        "illuminance_lux": 0.0
+      },
+      {
+        "time": "2026-12-13T23:23:10",
         "illuminance_lux": 0.0
       }
     ],
