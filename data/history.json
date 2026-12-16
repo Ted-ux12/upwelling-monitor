@@ -1,106 +1,10 @@
 {
-  "generated_at": "2026-12-16T23:30:00",
-  "window_start": "2026-12-10T00:00:00",
-  "data_through": "2026-12-16T23:30:00",
+  "generated_at": "2026-12-17T00:00:00",
+  "window_start": "2026-12-11T00:00:00",
+  "data_through": "2026-12-17T00:00:00",
   "sampling": "last_valid_sample_per_hour",
   "series": {
     "water_temp": [
-      {
-        "time": "2026-12-10T00:58:54",
-        "temperature_c": 11.875
-      },
-      {
-        "time": "2026-12-10T01:59:04",
-        "temperature_c": 11.937
-      },
-      {
-        "time": "2026-12-10T02:59:15",
-        "temperature_c": 11.687
-      },
-      {
-        "time": "2026-12-10T03:59:25",
-        "temperature_c": 11.687
-      },
-      {
-        "time": "2026-12-10T04:59:35",
-        "temperature_c": 11.687
-      },
-      {
-        "time": "2026-12-10T05:59:46",
-        "temperature_c": 11.687
-      },
-      {
-        "time": "2026-12-10T06:59:56",
-        "temperature_c": 11.625
-      },
-      {
-        "time": "2026-12-10T07:55:06",
-        "temperature_c": 11.437
-      },
-      {
-        "time": "2026-12-10T08:55:17",
-        "temperature_c": 11.687
-      },
-      {
-        "time": "2026-12-10T09:55:27",
-        "temperature_c": 11.687
-      },
-      {
-        "time": "2026-12-10T10:55:38",
-        "temperature_c": 11.875
-      },
-      {
-        "time": "2026-12-10T11:55:48",
-        "temperature_c": 12.0
-      },
-      {
-        "time": "2026-12-10T12:55:59",
-        "temperature_c": 12.187
-      },
-      {
-        "time": "2026-12-10T13:56:10",
-        "temperature_c": 12.312
-      },
-      {
-        "time": "2026-12-10T14:56:21",
-        "temperature_c": 12.312
-      },
-      {
-        "time": "2026-12-10T15:56:31",
-        "temperature_c": 12.375
-      },
-      {
-        "time": "2026-12-10T16:56:42",
-        "temperature_c": 12.187
-      },
-      {
-        "time": "2026-12-10T17:56:53",
-        "temperature_c": 12.062
-      },
-      {
-        "time": "2026-12-10T18:57:04",
-        "temperature_c": 12.062
-      },
-      {
-        "time": "2026-12-10T19:57:14",
-        "temperature_c": 12.0
-      },
-      {
-        "time": "2026-12-10T20:57:25",
-        "temperature_c": 12.062
-      },
-      {
-        "time": "2026-12-10T21:57:36",
-        "temperature_c": 12.0
-      },
-      {
-        "time": "2026-12-10T22:57:47",
-        "temperature_c": 12.0
-      },
-      {
-        "time": "2026-12-10T23:57:57",
-        "temperature_c": 11.937
-      },
       {
         "time": "2026-12-11T00:58:08",
         "temperature_c": 11.937
@@ -674,131 +578,11 @@
         "temperature_c": 9.937
       },
       {
-        "time": "2026-12-16T23:26:34",
-        "temperature_c": 9.937
+        "time": "2026-12-16T23:56:41",
+        "temperature_c": 9.875
       }
     ],
     "dht22": [
-      {
-        "time": "2026-12-10T00:57:24",
-        "enclosure_temperature_c": 11.4,
-        "enclosure_humidity_pct": 36.2
-      },
-      {
-        "time": "2026-12-10T01:57:25",
-        "enclosure_temperature_c": 11.4,
-        "enclosure_humidity_pct": 36.8
-      },
-      {
-        "time": "2026-12-10T02:57:26",
-        "enclosure_temperature_c": 11.3,
-        "enclosure_humidity_pct": 37.7
-      },
-      {
-        "time": "2026-12-10T03:57:28",
-        "enclosure_temperature_c": 11.3,
-        "enclosure_humidity_pct": 38.3
-      },
-      {
-        "time": "2026-12-10T04:57:29",
-        "enclosure_temperature_c": 11.3,
-        "enclosure_humidity_pct": 38.0
-      },
-      {
-        "time": "2026-12-10T05:57:30",
-        "enclosure_temperature_c": 11.2,
-        "enclosure_humidity_pct": 37.9
-      },
-      {
-        "time": "2026-12-10T06:57:31",
-        "enclosure_temperature_c": 11.1,
-        "enclosure_humidity_pct": 37.8
-      },
-      {
-        "time": "2026-12-10T07:57:32",
-        "enclosure_temperature_c": 11.0,
-        "enclosure_humidity_pct": 37.1
-      },
-      {
-        "time": "2026-12-10T08:57:33",
-        "enclosure_temperature_c": 11.3,
-        "enclosure_humidity_pct": 36.3
-      },
-      {
-        "time": "2026-12-10T09:57:35",
-        "enclosure_temperature_c": 11.5,
-        "enclosure_humidity_pct": 35.4
-      },
-      {
-        "time": "2026-12-10T10:57:36",
-        "enclosure_temperature_c": 11.6,
-        "enclosure_humidity_pct": 35.4
-      },
-      {
-        "time": "2026-12-10T11:57:37",
-        "enclosure_temperature_c": 12.3,
-        "enclosure_humidity_pct": 35.2
-      },
-      {
-        "time": "2026-12-10T12:57:38",
-        "enclosure_temperature_c": 12.5,
-        "enclosure_humidity_pct": 34.5
-      },
-      {
-        "time": "2026-12-10T13:57:40",
-        "enclosure_temperature_c": 12.4,
-        "enclosure_humidity_pct": 34.2
-      },
-      {
-        "time": "2026-12-10T14:57:41",
-        "enclosure_temperature_c": 12.3,
-        "enclosure_humidity_pct": 34.5
-      },
-      {
-        "time": "2026-12-10T15:57:42",
-        "enclosure_temperature_c": 12.2,
-        "enclosure_humidity_pct": 34.4
-      },
-      {
-        "time": "2026-12-10T16:57:44",
-        "enclosure_temperature_c": 11.8,
-        "enclosure_humidity_pct": 34.4
-      },
-      {
-        "time": "2026-12-10T17:57:45",
-        "enclosure_temperature_c": 11.7,
-        "enclosure_humidity_pct": 34.3
-      },
-      {
-        "time": "2026-12-10T18:57:46",
-        "enclosure_temperature_c": 11.8,
-        "enclosure_humidity_pct": 34.3
-      },
-      {
-        "time": "2026-12-10T19:57:48",
-        "enclosure_temperature_c": 11.8,
-        "enclosure_humidity_pct": 34.5
-      },
-      {
-        "time": "2026-12-10T20:57:49",
-        "enclosure_temperature_c": 11.6,
-        "enclosure_humidity_pct": 35.0
-      },
-      {
-        "time": "2026-12-10T21:57:51",
-        "enclosure_temperature_c": 11.6,
-        "enclosure_humidity_pct": 35.1
-      },
-      {
-        "time": "2026-12-10T22:57:52",
-        "enclosure_temperature_c": 11.6,
-        "enclosure_humidity_pct": 35.4
-      },
-      {
-        "time": "2026-12-10T23:57:54",
-        "enclosure_temperature_c": 11.6,
-        "enclosure_humidity_pct": 35.0
-      },
       {
         "time": "2026-12-11T00:57:55",
         "enclosure_temperature_c": 11.4,
@@ -1515,108 +1299,12 @@
         "enclosure_humidity_pct": 37.7
       },
       {
-        "time": "2026-12-16T23:28:59",
+        "time": "2026-12-16T23:59:01",
         "enclosure_temperature_c": 9.5,
-        "enclosure_humidity_pct": 36.9
+        "enclosure_humidity_pct": 35.9
       }
     ],
     "light": [
-      {
-        "time": "2026-12-10T00:59:05",
-        "illuminance_lux": 0.0
-      },
-      {
-        "time": "2026-12-10T01:59:11",
-        "illuminance_lux": 0.0
-      },
-      {
-        "time": "2026-12-10T02:59:18",
-        "illuminance_lux": 0.0
-      },
-      {
-        "time": "2026-12-10T03:59:24",
-        "illuminance_lux": 0.0
-      },
-      {
-        "time": "2026-12-10T04:59:31",
-        "illuminance_lux": 0.0
-      },
-      {
-        "time": "2026-12-10T05:59:38",
-        "illuminance_lux": 0.0
-      },
-      {
-        "time": "2026-12-10T06:59:43",
-        "illuminance_lux": 14.0
-      },
-      {
-        "time": "2026-12-10T07:59:51",
-        "illuminance_lux": 103.0
-      },
-      {
-        "time": "2026-12-10T08:59:56",
-        "illuminance_lux": 294.0
-      },
-      {
-        "time": "2026-12-10T09:59:03",
-        "illuminance_lux": 439.0
-      },
-      {
-        "time": "2026-12-10T10:59:11",
-        "illuminance_lux": 537.0
-      },
-      {
-        "time": "2026-12-10T11:59:17",
-        "illuminance_lux": 638.0
-      },
-      {
-        "time": "2026-12-10T12:59:24",
-        "illuminance_lux": 1144.0
-      },
-      {
-        "time": "2026-12-10T13:59:33",
-        "illuminance_lux": 438.0
-      },
-      {
-        "time": "2026-12-10T14:57:38",
-        "illuminance_lux": 164.0
-      },
-      {
-        "time": "2026-12-10T15:59:44",
-        "illuminance_lux": 313.0
-      },
-      {
-        "time": "2026-12-10T16:59:50",
-        "illuminance_lux": 0.0
-      },
-      {
-        "time": "2026-12-10T17:57:56",
-        "illuminance_lux": 0.0
-      },
-      {
-        "time": "2026-12-10T18:59:03",
-        "illuminance_lux": 0.0
-      },
-      {
-        "time": "2026-12-10T19:59:09",
-        "illuminance_lux": 0.0
-      },
-      {
-        "time": "2026-12-10T20:59:16",
-        "illuminance_lux": 0.0
-      },
-      {
-        "time": "2026-12-10T21:59:21",
-        "illuminance_lux": 0.0
-      },
-      {
-        "time": "2026-12-10T22:59:28",
-        "illuminance_lux": 0.0
-      },
-      {
-        "time": "2026-12-10T23:59:35",
-        "illuminance_lux": 0.0
-      },
       {
         "time": "2026-12-11T00:59:18",
         "illuminance_lux": 0.0
@@ -2190,7 +1878,7 @@
         "illuminance_lux": 0.0
       },
       {
-        "time": "2026-12-16T23:24:55",
+        "time": "2026-12-16T23:53:58",
         "illuminance_lux": 0.0
       }
     ],
@@ -2708,7 +2396,7 @@
         "daily_consumption_kwh": 0.0
       },
       {
-        "time": "2026-12-16T23:25:03",
+        "time": "2026-12-16T23:55:03",
         "battery_voltage_v": 49.0,
         "battery_current_a": 0.0,
         "battery_power_w": 14.0,
