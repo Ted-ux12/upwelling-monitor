@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T12:30:00",
+  "generated_at": "2026-12-20T13:00:00",
   "window_start": "2026-12-14T00:00:00",
-  "data_through": "2026-12-20T12:30:00",
+  "data_through": "2026-12-20T13:00:00",
   "sampling": "last_valid_sample_per_hour",
   "series": {
     "water_temp": [
@@ -630,8 +630,8 @@
         "temperature_c": 9.937
       },
       {
-        "time": "2026-12-20T12:26:09",
-        "temperature_c": 10.0
+        "time": "2026-12-20T12:56:16",
+        "temperature_c": 10.125
       }
     ],
     "dht22": [
@@ -1416,9 +1416,9 @@
         "enclosure_humidity_pct": 23.9
       },
       {
-        "time": "2026-12-20T12:25:24",
-        "enclosure_temperature_c": 10.5,
-        "enclosure_humidity_pct": 22.3
+        "time": "2026-12-20T12:55:27",
+        "enclosure_temperature_c": 10.6,
+        "enclosure_humidity_pct": 22.2
       }
     ],
     "light": [
@@ -2047,8 +2047,8 @@
         "illuminance_lux": 345.0
       },
       {
-        "time": "2026-12-20T12:24:15",
-        "illuminance_lux": 380.0
+        "time": "2026-12-20T12:54:17",
+        "illuminance_lux": 454.0
       }
     ],
     "inverter": [
@@ -3925,18 +3925,18 @@
         "daily_consumption_kwh": 0.0
       },
       {
-        "time": "2026-12-20T12:25:03",
-        "battery_voltage_v": 51.9,
-        "battery_current_a": 0.0,
-        "battery_power_w": 0.0,
-        "battery_soc_est_pct": 72.5,
-        "pv_voltage_v": 88.7,
-        "pv_current_a": 0.4,
-        "pv_power_w": 41.0,
+        "time": "2026-12-20T12:55:03",
+        "battery_voltage_v": 55.0,
+        "battery_current_a": 6.2,
+        "battery_power_w": 341.0,
+        "battery_soc_est_pct": 98.33,
+        "pv_voltage_v": 82.8,
+        "pv_current_a": 5.5,
+        "pv_power_w": 464.0,
         "ac_output_voltage_v": 219.8,
         "ac_output_frequency_hz": 50.0,
         "ac_output_power_w": 0.0,
-        "daily_generation_kwh": 0.2,
+        "daily_generation_kwh": 0.5,
         "total_generation_kwh": 31.0,
         "daily_consumption_kwh": 0.0
       }
