@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T06:00:00",
+  "generated_at": "2026-12-23T06:30:00",
   "window_start": "2026-12-17T00:00:00",
-  "data_through": "2026-12-23T06:00:00",
+  "data_through": "2026-12-23T06:30:00",
   "sampling": "last_valid_sample_per_hour",
   "series": {
     "water_temp": [
@@ -603,6 +603,10 @@
       },
       {
         "time": "2026-12-23T05:57:38",
+        "temperature_c": 9.875
+      },
+      {
+        "time": "2026-12-23T06:27:46",
         "temperature_c": 9.875
       }
     ],
@@ -1356,9 +1360,259 @@
         "time": "2026-12-23T05:56:50",
         "enclosure_temperature_c": 9.7,
         "enclosure_humidity_pct": 46.9
+      },
+      {
+        "time": "2026-12-23T06:26:54",
+        "enclosure_temperature_c": 9.6,
+        "enclosure_humidity_pct": 46.5
       }
     ],
-    "light": [],
+    "light": [
+      {
+        "time": "2026-12-17T00:59:04",
+        "illuminance_lux": 0.0
+      },
+      {
+        "time": "2026-12-17T01:59:10",
+        "illuminance_lux": 0.0
+      },
+      {
+        "time": "2026-12-17T02:59:16",
+        "illuminance_lux": 0.0
+      },
+      {
+        "time": "2026-12-17T03:59:22",
+        "illuminance_lux": 0.0
+      },
+      {
+        "time": "2026-12-17T04:58:28",
+        "illuminance_lux": 0.0
+      },
+      {
+        "time": "2026-12-17T05:59:34",
+        "illuminance_lux": 0.0
+      },
+      {
+        "time": "2026-12-17T06:59:40",
+        "illuminance_lux": 24.0
+      },
+      {
+        "time": "2026-12-17T07:58:46",
+        "illuminance_lux": 293.0
+      },
+      {
+        "time": "2026-12-17T08:59:52",
+        "illuminance_lux": 399.0
+      },
+      {
+        "time": "2026-12-17T09:58:58",
+        "illuminance_lux": 512.0
+      },
+      {
+        "time": "2026-12-17T10:56:04",
+        "illuminance_lux": 686.0
+      },
+      {
+        "time": "2026-12-17T11:58:10",
+        "illuminance_lux": 991.0
+      },
+      {
+        "time": "2026-12-17T12:59:16",
+        "illuminance_lux": 1562.0
+      },
+      {
+        "time": "2026-12-17T13:59:22",
+        "illuminance_lux": 305.0
+      },
+      {
+        "time": "2026-12-17T14:59:29",
+        "illuminance_lux": 1255.0
+      },
+      {
+        "time": "2026-12-17T15:58:35",
+        "illuminance_lux": 43.0
+      },
+      {
+        "time": "2026-12-17T16:59:42",
+        "illuminance_lux": 0.0
+      },
+      {
+        "time": "2026-12-17T17:58:49",
+        "illuminance_lux": 0.0
+      },
+      {
+        "time": "2026-12-17T18:58:57",
+        "illuminance_lux": 0.0
+      },
+      {
+        "time": "2026-12-17T19:59:04",
+        "illuminance_lux": 0.0
+      },
+      {
+        "time": "2026-12-17T20:59:11",
+        "illuminance_lux": 0.0
+      },
+      {
+        "time": "2026-12-17T21:58:18",
+        "illuminance_lux": 0.0
+      },
+      {
+        "time": "2026-12-17T22:59:25",
+        "illuminance_lux": 0.0
+      },
+      {
+        "time": "2026-12-17T23:59:32",
+        "illuminance_lux": 0.0
+      },
+      {
+        "time": "2026-12-18T00:59:38",
+        "illuminance_lux": 0.0
+      },
+      {
+        "time": "2026-12-18T01:59:45",
+        "illuminance_lux": 0.0
+      },
+      {
+        "time": "2026-12-18T02:59:52",
+        "illuminance_lux": 0.0
+      },
+      {
+        "time": "2026-12-18T03:54:00",
+        "illuminance_lux": 0.0
+      },
+      {
+        "time": "2026-12-18T04:58:07",
+        "illuminance_lux": 0.0
+      },
+      {
+        "time": "2026-12-18T05:59:14",
+        "illuminance_lux": 0.0
+      },
+      {
+        "time": "2026-12-18T06:59:20",
+        "illuminance_lux": 2.0
+      },
+      {
+        "time": "2026-12-18T07:59:27",
+        "illuminance_lux": 83.0
+      },
+      {
+        "time": "2026-12-18T08:59:34",
+        "illuminance_lux": 169.0
+      },
+      {
+        "time": "2026-12-18T09:59:40",
+        "illuminance_lux": 225.0
+      },
+      {
+        "time": "2026-12-18T10:59:46",
+        "illuminance_lux": 326.0
+      },
+      {
+        "time": "2026-12-18T11:58:53",
+        "illuminance_lux": 398.0
+      },
+      {
+        "time": "2026-12-18T12:53:59",
+        "illuminance_lux": 508.0
+      },
+      {
+        "time": "2026-12-18T13:58:07",
+        "illuminance_lux": 836.0
+      },
+      {
+        "time": "2026-12-18T14:59:14",
+        "illuminance_lux": 7744.0
+      },
+      {
+        "time": "2026-12-18T15:59:20",
+        "illuminance_lux": 131.0
+      },
+      {
+        "time": "2026-12-18T16:59:26",
+        "illuminance_lux": 0.0
+      },
+      {
+        "time": "2026-12-18T17:59:32",
+        "illuminance_lux": 0.0
+      },
+      {
+        "time": "2026-12-18T18:58:39",
+        "illuminance_lux": 0.0
+      },
+      {
+        "time": "2026-12-18T19:58:45",
+        "illuminance_lux": 0.0
+      },
+      {
+        "time": "2026-12-18T20:58:53",
+        "illuminance_lux": 0.0
+      },
+      {
+        "time": "2026-12-18T21:57:58",
+        "illuminance_lux": 0.0
+      },
+      {
+        "time": "2026-12-18T22:59:06",
+        "illuminance_lux": 0.0
+      },
+      {
+        "time": "2026-12-18T23:59:12",
+        "illuminance_lux": 0.0
+      },
+      {
+        "time": "2026-12-19T00:58:19",
+        "illuminance_lux": 0.0
+      },
+      {
+        "time": "2026-12-19T01:59:26",
+        "illuminance_lux": 0.0
+      },
+      {
+        "time": "2026-12-19T02:59:32",
+        "illuminance_lux": 0.0
+      },
+      {
+        "time": "2026-12-19T03:57:38",
+        "illuminance_lux": 0.0
+      },
+      {
+        "time": "2026-12-19T04:59:43",
+        "illuminance_lux": 0.0
+      },
+      {
+        "time": "2026-12-19T05:59:50",
+        "illuminance_lux": 0.0
+      },
+      {
+        "time": "2026-12-19T06:58:57",
+        "illuminance_lux": 4.0
+      },
+      {
+        "time": "2026-12-19T07:59:04",
+        "illuminance_lux": 56.0
+      },
+      {
+        "time": "2026-12-19T08:59:11",
+        "illuminance_lux": 194.0
+      },
+      {
+        "time": "2026-12-19T09:59:17",
+        "illuminance_lux": 311.0
+      },
+      {
+        "time": "2026-12-19T10:58:24",
+        "illuminance_lux": 325.0
+      },
+      {
+        "time": "2026-12-19T11:59:33",
+        "illuminance_lux": 400.0
+      },
+      {
+        "time": "2026-12-19T12:29:35",
+        "illuminance_lux": 528.0
+      }
+    ],
     "inverter": [
       {
         "time": "2026-12-17T00:55:03",
@@ -3746,6 +4000,22 @@
       },
       {
         "time": "2026-12-23T05:55:01",
+        "battery_voltage_v": 50.7,
+        "battery_current_a": 0.0,
+        "battery_power_w": 15.0,
+        "battery_soc_est_pct": 62.5,
+        "pv_voltage_v": 0.1,
+        "pv_current_a": 0.0,
+        "pv_power_w": 0.0,
+        "ac_output_voltage_v": 219.7,
+        "ac_output_frequency_hz": 50.0,
+        "ac_output_power_w": 0.0,
+        "daily_generation_kwh": 0.0,
+        "total_generation_kwh": 33.0,
+        "daily_consumption_kwh": 0.0
+      },
+      {
+        "time": "2026-12-23T06:25:01",
         "battery_voltage_v": 50.7,
         "battery_current_a": 0.0,
         "battery_power_w": 15.0,
