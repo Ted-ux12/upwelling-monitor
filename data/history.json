@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T21:00:00",
+  "generated_at": "2026-12-23T21:30:00",
   "window_start": "2026-12-17T00:00:00",
-  "data_through": "2026-12-23T21:00:00",
+  "data_through": "2026-12-23T21:30:00",
   "sampling": "last_valid_sample_per_hour",
   "series": {
     "water_temp": [
@@ -663,6 +663,10 @@
       },
       {
         "time": "2026-12-23T20:57:26",
+        "temperature_c": 10.562
+      },
+      {
+        "time": "2026-12-23T21:27:33",
         "temperature_c": 10.562
       }
     ],
@@ -1491,6 +1495,11 @@
         "time": "2026-12-23T20:56:48",
         "enclosure_temperature_c": 11.0,
         "enclosure_humidity_pct": 44.1
+      },
+      {
+        "time": "2026-12-23T21:26:52",
+        "enclosure_temperature_c": 10.8,
+        "enclosure_humidity_pct": 43.2
       }
     ],
     "light": [
@@ -2151,7 +2160,11 @@
         "illuminance_lux": 0.0
       },
       {
-        "time": "2026-12-23T20:54:34",
+        "time": "2026-12-23T20:59:34",
+        "illuminance_lux": 0.0
+      },
+      {
+        "time": "2026-12-23T21:24:36",
         "illuminance_lux": 0.0
       }
     ],
@@ -4787,6 +4800,22 @@
         "battery_power_w": 20.0,
         "battery_soc_est_pct": 56.67,
         "pv_voltage_v": 0.0,
+        "pv_current_a": 0.0,
+        "pv_power_w": 0.0,
+        "ac_output_voltage_v": 219.7,
+        "ac_output_frequency_hz": 50.0,
+        "ac_output_power_w": 0.0,
+        "daily_generation_kwh": 0.0,
+        "total_generation_kwh": 33.0,
+        "daily_consumption_kwh": 0.0
+      },
+      {
+        "time": "2026-12-23T21:25:05",
+        "battery_voltage_v": 50.0,
+        "battery_current_a": 0.0,
+        "battery_power_w": 15.0,
+        "battery_soc_est_pct": 56.67,
+        "pv_voltage_v": 0.1,
         "pv_current_a": 0.0,
         "pv_power_w": 0.0,
         "ac_output_voltage_v": 219.7,
