@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-26T18:00:00",
-  "data_through": "2026-12-26T18:00:00",
+  "generated_at": "2026-12-26T18:30:00",
+  "data_through": "2026-12-26T18:30:00",
   "update_frequency": "daily",
   "sensors": {
     "water_temp": {
       "status": "ok",
-      "sample_time": "2026-12-26T17:56:20",
+      "sample_time": "2026-12-26T18:26:28",
       "values": {
-        "temperature_c": 7.812
+        "temperature_c": 7.875
       }
     },
     "dht22": {
       "status": "ok",
-      "sample_time": "2026-12-26T17:59:56",
+      "sample_time": "2026-12-26T18:30:00",
       "values": {
-        "enclosure_temperature_c": 7.7,
-        "enclosure_humidity_pct": 23.0
+        "enclosure_temperature_c": 7.6,
+        "enclosure_humidity_pct": 23.2
       }
     },
     "light": {
@@ -25,7 +25,7 @@
     },
     "inverter": {
       "status": "ok",
-      "sample_time": "2026-12-26T17:55:04",
+      "sample_time": "2026-12-26T18:25:04",
       "values": {
         "battery_voltage_v": 47.2,
         "battery_current_a": 0.0,
